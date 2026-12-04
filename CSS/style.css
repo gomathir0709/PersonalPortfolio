@@ -119,3 +119,13 @@ button:hover {
 .skip-link:focus {
     top: 10px;
 }
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px;
+}
+
+nav a:focus {
+    outline: 3px solid #ffcc00;
+    outline-offset: 3px;
+}
